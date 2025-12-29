@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>تواصل معنا - أبو بكر الصديق</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Aref+Ruqaa:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="logo">
+                <h1>أبو بكر الصديق</h1>
+                <p>أول الخلفاء الراشدين</p>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="index.html">الرئيسية</a></li>
+                    <li><a href="achievements.html">الإنجازات</a></li>
+                    <li><a href="contact.html" class="active">تواصل معنا</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="contact-section">
+            <div class="contact-header">
+                <h2>نموذج التواصل والآراء</h2>
+                <p>يسعدنا استقبال ملاحظاتكم حول الموقع التعليمي للصحابي أبو بكر الصديق.</p>
+            </div>
+
+            <div class="contact-container">
+                <form class="contact-form">
+                    <div class="form-group">
+                        <label for="name">الاسم الكامل:</label>
+                        <input type="text" id="name" name="name" placeholder="أدخل اسمك هنا" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">البريد الإلكتروني:</label>
+                        <input type="email" id="email" name="email" placeholder="example@mail.com" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="subject">الموضوع:</label>
+                        <select id="subject" name="subject">
+                            <option value="feedback">رأي حول الموقع</option>
+                            <option value="suggestion">اقتراح جديد</option>
+                            <option value="question">سؤال تاريخي</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">الرسالة:</label>
+                        <textarea id="message" name="message" rows="5" placeholder="اكتب رسالتك هنا..." required></textarea>
+                    </div>
+                    <button type="submit" class="submit-btn">إرسال النموذج</button>
+                </form>
+
+                <div class="contact-info-box">
+                    <h3>معلومات المشروع</h3>
+                    <div class="info-item">
+                        <strong>إعداد الطالب:</strong>
+                        <span>عبدالله أحمد آل صالح</span>
+                    </div>
+                    <div class="info-item">
+                        <strong>الصف:</strong>
+                        <span>1/4</span>
+                    </div>
+                    <div class="info-item">
+                        <strong>المعلم:</strong>
+                        <span>إبراهيم دغريري</span>
+                    </div>
+                    <div class="info-item">
+                        <strong>المدرسة:</strong>
+                        <span>مشروع تعليمي 2025</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-info">
+                <p>إعداد الطالب: <strong>عبدالله أحمد آل صالح</strong></p>
+                <p>الصف: <strong>1/4</strong> | المعلم: <strong>إبراهيم دغريري</strong></p>
+            </div>
+            <p class="copyright">© 2025 - جميع الحقوق محفوظة</p>
+        </div>
+    </footer>
+</body>
+</html>
